@@ -3,111 +3,194 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CraftPédia | O Guia Definitivo de Biomas e Mobs</title>
+    <meta name="description" content="Embarque na maior aventura dos mares. Descubra os segredos do One Piece, domine os mistérios das Akuma no Mi e junte-se à tripulação rumo a Laugh Tale.">
+    <title>One Piece: O Próximo Rei dos Piratas | Vivencie essa Jornada</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="accessibility-bar">
+    <div class="accessibility-bar" role="complementary" aria-label="Ferramentas de Acessibilidade">
         <div class="container accessibility-container">
             <span class="accessibility-label">Acessibilidade:</span>
-            <div class="accessibility-actions">
-                <button id="btn-font-decrease" aria-label="Diminuir fonte">A-</button>
-                <button id="btn-font-increase" aria-label="Aumentar fonte">A+</button>
-                <button id="btn-contrast" aria-label="Alternar Alto Contraste">Alto Contraste</button>
+            <div class="accessibility-buttons">
+                <button id="btn-font-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+                <button id="btn-font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+                <button id="btn-contrast" aria-label="Alternar Alto Contraste"><i class="fas fa-adjust"></i> Alto Contraste</button>
             </div>
         </div>
     </div>
 
     <header class="main-header">
         <div class="container header-container">
-            <div class="logo">Craft<span>Pédia</span></div>
-            <nav class="main-nav">
-                <a href="#biomas">Biomas</a>
-                <a href="#mobs">Mobs</a>
-                <a href="#faq">Perguntas Frequentes</a>
-                <a href="#cta" class="btn-primary-sm">Explorar Agora</a>
+            <div class="logo">
+                <span class="logo-highlight">ONE</span>PIECE
+            </div>
+            <nav class="main-nav" aria-label="Navegação Principal">
+                <a href="#features">O Universo</a>
+                <a href="#saga-carousel">As Sagas</a>
+                <a href="#faq">Dúvidas</a>
             </nav>
+            <a href="#cta-form" class="btn btn-secondary">Zarpar Agora</a>
         </div>
     </header>
 
-    <section class="hero">
+    <section class="hero-section">
         <div class="container hero-container">
             <div class="hero-content">
-                <span class="badge">Enciclopédia Completa</span>
-                <h1>Explore os mistérios de cada bloco do Overworld ao End</h1>
-                <p>Domine o ecossistema de Minecraft. Descubra segredos de geração de biomas, comportamentos de criaturas e estratégias de sobrevivência fundamentais para sua jornada.</p>
+                <span class="hero-badge"><i class="fas fa-anchor"></i> A Maior Saga de Todos os Tempos</span>
+                <h1>O Tesouro do Rei dos Piratas Está Esperando por Você</h1>
+                <p>Deixe o mar calmo para trás. Junte-se a Luffy e aos Chapéus de Palha na busca definitiva pela liberdade, camaradagem e o lendário One Piece. O Novo Mundo te chama.</p>
                 <div class="hero-actions">
-                    <a href="#biomas" class="btn-primary">Ver Biomas</a>
-                    <a href="#mobs" class="btn-secondary">Ver Mobs</a>
+                    <a href="#cta-form" class="btn btn-primary">Entrar para a Tripulação</a>
+                    <a href="#features" class="btn btn-outline">Explorar o Mapa</a>
                 </div>
             </div>
-            <div class="hero-visual">
-                <div class="visual-card">
-                    <div class="card-badge">Destaque da Semana</div>
-                    <h3>O Guia Definitivo do Nether</h3>
-                    <p>Sobreviva aos perigos das fortalezas e aprenda a rastrear os raros detritos ancestrais com eficiência geométrica.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="biomas" class="biomes-section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Biomas Fascinantes</h2>
-                <p>Das florestas densas aos desertos implacáveis, cada região possui regras e recursos únicos.</p>
-            </div>
-            
-            <div class="carousel-container">
-                <div class="carousel-track" id="biomes-carousel">
+            <div class="hero-image-container">
+                <div class="hero-card-visual">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <span class="card-tag">Recompensa</span>
+                        <h3 class="card-title">Monkey D. Luffy</h3>
+                        <p class="card-price">฿ 3,000,000,000</p>
                     </div>
-                <div class="carousel-controls">
-                    <button class="carousel-btn" id="prev-biome" aria-label="Slide anterior">❮</button>
-                    <button class="carousel-btn" id="next-biome" aria-label="Próximo slide">❯</button>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="mobs" class="mobs-section">
+    <section id="features" class="features-section">
         <div class="container">
             <div class="section-header">
-                <h2>Criaturas e Mobs</h2>
-                <p>Conheça os habitantes do mundo: aliados úteis, neutros enigmáticos e predadores noturnos.</p>
+                <h2>Os Mistérios da Grande Linha</h2>
+                <p>Tudo o que você precisa dominar para sobreviver e prosperar nos mares mais perigosos do mundo.</p>
             </div>
-
-            <div class="mobs-grid" id="mobs-grid">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-apple-alt"></i></div>
+                    <h3>Akuma no Mi</h3>
+                    <p>Frutos misteriosos que concedem poderes sobre-humanos a quem os consome, cobrando como preço a eterna incapacidade de nadar.</p>
                 </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>O Poder do Haki</h3>
+                    <p>A força da própria força de vontade espiritual. Desperte o Haki do Armamento, Observação ou o raríssimo Haki do Rei Supremo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>Os Poneglyphs</h3>
+                    <p>Monólitos indestrutíveis espalhados pelo mundo que guardam a história proibida do Século Perdido e as coordenadas para Laugh Tale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="saga-carousel" class="carousel-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>As Grandes Sagas da Jornada</h2>
+                <p>Navegue pelos arcos mais impactantes que moldaram a era dos piratas.</p>
+            </div>
+            <div class="carousel-wrapper">
+                <button class="carousel-control prev" id="carousel-prev" aria-label="Slide anterior"><i class="fas fa-chevron-left"></i></button>
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carousel-track">
+                        </div>
+                </div>
+                <button class="carousel-control next" id="carousel-next" aria-label="Próximo slide"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-nav" id="carousel-nav">
+                </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quem Já Embarcou Confirma</h2>
+                <p>Histórias reais de quem aceitou o chamado dos mares e teve sua vida transformada pela grandiosidade desta obra.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testimonial-text">"A riqueza do mundo construído por Eiichiro Oda é incomparável. Cada ilha tem sua própria cultura, política e mistérios. Não é apenas um anime, é uma lição de vida sobre liberdade."</p>
+                    <div class="testimonial-user">
+                        <strong>Arthur M.</strong>
+                        <span>Fã há 12 anos e Colecionador</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testimonial-text">"Achei que mais de mil episódios seriam cansativos, mas a narrativa te prende de uma forma que você só quer ver o próximo mistério ser revelado. Chorei com um navio. Recomendo fortemente."</p>
+                    <div class="testimonial-user">
+                        <strong>Beatriz L.</strong>
+                        <span>Maratonou a saga inteira em 2025</span>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
     <section id="faq" class="faq-section">
         <div class="container">
             <div class="section-header">
-                <h2>Dúvidas de Sobrevivência</h2>
-                <p>Respostas rápidas para as principais dúvidas mecânicas sobre o ecossistema do jogo.</p>
+                <h2>Perguntas Frequentes dos Navegantes</h2>
+                <p>Tire suas dúvidas antes de içar as velas rumo ao desconhecido.</p>
             </div>
-
-            <div class="accordion-container" id="faq-accordion">
+            <div class="faq-container" id="faq-accordion">
                 </div>
         </div>
     </section>
 
-    <section id="cta" class="cta-section">
+    <section id="cta-form" class="cta-section">
         <div class="container cta-container">
-            <h2>Pronto para dominar o seu próximo mapa?</h2>
-            <p>Fique por dentro de todas as atualizações de ecossistemas, novas criaturas e mecânicas técnicas do ecossistema de blocos mais famoso do mundo.</p>
-            <button class="btn-primary">Inscrever-se na Newsletter</button>
+            <div class="cta-info">
+                <h2>Não Espere o Próximo Século Perdido</h2>
+                <p>Inscreva-se hoje para receber guias exclusivos sobre as Akuma no Mi, atualizações semanais dos últimos arcos do mangá e artes em alta definição diretamente no seu e-mail.</p>
+                <div class="cta-benefit-item"><i class="fas fa-check-circle"></i> Acesso à comunidade exclusiva de nakamas.</div>
+                <div class="cta-benefit-item"><i class="fas fa-check-circle"></i> Resumos detalhados pós-capítulo sem spoilers indesejados.</div>
+            </div>
+            <div class="cta-form-wrapper">
+                <form id="form-lead" novalidate>
+                    <div class="form-group">
+                        <label for="input-name">Seu Nome / Alcunha Pirata</label>
+                        <input type="text" id="input-name" required placeholder="Ex: Roronoa Zoro">
+                    </div>
+                    <div class="form-group">
+                        <label for="input-email">Seu Melhor E-mail</label>
+                        <input type="email" id="input-email" required placeholder="Ex: espadachim@grandline.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="select-role">Sua Função Ideal na Tripulação</label>
+                        <select id="select-role">
+                            <option value="capitao">Capitão</option>
+                            <option value="imediato">Imediato / Espadachim</option>
+                            <option value="navegador">Navegador(a)</option>
+                            <option value="atleta">Atirador / Construtor</option>
+                            <option value="cozinheiro">Cozinheiro</option>
+                            <option value="medico">Médico</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Quero Fazer Parte da Tripulação</button>
+                </form>
+                <div id="form-success-msg" class="success-message" style="display: none;">
+                    <i class="fas fa-skull-crossbones"></i> Bem-vindo a bordo, Nakama! Verifique seus sinalizadores (e-mail) para instruções.
+                </div>
+            </div>
         </div>
     </section>
 
     <footer class="main-footer">
         <div class="container footer-container">
-            <p>&copy; 2026 CraftPédia. Todos os direitos reservados. Este site é um guia de fãs e não possui filiação com a Mojang ou Microsoft.</p>
+            <p>&copy; 2026 One Piece Universo. Desenvolvido exclusivamente para fins informativos e entretenimento de fãs. Todos os direitos de imagem pertencem à Eiichiro Oda/Shueisha/Toei Animation.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
         </div>
     </footer>
 
