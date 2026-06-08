@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraftMaster Pro | Domine o Universo de Minecraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="complementary" aria-label="Controles de Acessibilidade">
+        <div class="container accessibility-container">
+            <span class="accessibility-label">Acessibilidade:</span>
+            <div class="accessibility-buttons">
+                <button id="btn-font-decrease" aria-label="Diminuir tamanho da fonte">A-</button>
+                <button id="btn-font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
+                <button id="btn-contrast" aria-label="Alternar Alto Contraste"><i class="fa-solid fa-circle-half-stroke"></i> Alto Contraste</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fa-solid fa-cube logo-icon"></i>
+                <span>Craft<span class="text-gradient">Master</span></span>
+            </div>
+            <nav class="main-nav" aria-label="Navegação Principal">
+                <a href="#beneficios">Benefícios</a>
+                <a href="#cursos">Conteúdo</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <a href="#cta-section" class="btn btn-primary btn-sm">Quero Jogar Como Pro</a>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tagline"><i class="fa-solid fa-trophy"></i> O Treinamento Definitivo</span>
+                <h1>Deixe de ser um Noob. Torne-se um <span class="text-gradient">Mestre do Minecraft</span>.</h1>
+                <p class="hero-lead">Aprenda as técnicas avançadas de construção, automação com Redstone e estratégias de sobrevivência que os maiores YouTubers e Pro-Players usam secretamente todos os dias.</p>
+                <div class="hero-actions">
+                    <a href="#cta-section" class="btn btn-primary btn-lg">Garantir Meu Acesso Imediato</a>
+                    <a href="#beneficios" class="btn btn-secondary btn-lg">Saber Mais</a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-item"><i class="fa-solid fa-shield-halved"></i> 7 Dias de Garantia</div>
+                    <div class="trust-item"><i class="fa-solid fa-bolt"></i> Acesso Vitalício</div>
+                    <div class="trust-item"><i class="fa-solid fa-users"></i> +5.000 Alunos</div>
+                </div>
+            </div>
+            <div class="hero-media">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1605899435973-ca2d1a8861cf?q=80&w=800&auto=format&fit=crop" alt="Construção épica no Minecraft ilustrando o treinamento avançado" class="hero-img">
+                    <div class="floating-badge">
+                        <i class="fa-solid fa-star"></i>
+                        <span>Nota 4.9/5 pelas comunidades</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>O Que Você Vai <span class="text-gradient">Dominar</span></h2>
+                <p>Desenvolva habilidades que vão impressionar seus amigos e transformar qualquer servidor no seu playground pessoal.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-compass"></i></div>
+                    <h3>Sobrevivência Hardcore</h3>
+                    <p>Estratégias para dominar as primeiras 24 horas, derrotar o Ender Dragon sem dificuldades e colonizar o Nether com total segurança.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-gears"></i></div>
+                    <h3>Engenharia de Redstone</h3>
+                    <p>Crie farms automáticas de ferro, plantações 100% autônomas e sistemas complexos de automação industrial dentro do jogo.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-hammer"></i></div>
+                    <h3>Arquitetura e Megaconstruções</h3>
+                    <p>Aprenda conceitos de volumetria, paleta de blocos, sombreamento e profundidade para criar castelos e cidades imperiais fantásticas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cursos" class="carousel-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Por Dentro do <span class="text-gradient">Treinamento</span></h2>
+                <p>Navegue pelos módulos exclusivos preparados para acelerar a sua evolução técnica.</p>
+            </div>
+            <div class="carousel-wrapper">
+                <button class="carousel-control prev" id="carousel-prev" aria-label="Slide anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carousel-track">
+                        </div>
+                </div>
+                <button class="carousel-control next" id="carousel-next" aria-label="Próximo slide"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quem Já Aprendeu, <span class="text-gradient">Aprova</span></h2>
+                <p>Veja os resultados reais de quem aplicou o nosso método de engenharia e design de blocos.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="testimonial-text">"Minhas farms de Redstone viviam quebrando. Depois do curso, montei um sistema de sorting automatizado interligando 4 vilas. O pessoal do meu servidor ficou de queixo caído!"</p>
+                    <div class="testimonial-user">
+                        <div class="user-avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+                        <div>
+                            <h4>Lucas "RedBuilder" S.</h4>
+                            <span>Aluno do Módulo Avançado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="testimonial-text">"Eu só sabia fazer casa de terra e bloco de pedra plano. Aprendi sobre profundidade e paletas de cores e hoje sou o construtor oficial do maior servidor da minha faculdade."</p>
+                    <div class="testimonial-user">
+                        <div class="user-avatar"><i class="fa-solid fa-user-ninja"></i></div>
+                        <div>
+                            <h4>Mariana K.</h4>
+                            <span>Aluna do Módulo Arquitetura</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <div class="container faq-container">
+            <div class="section-header">
+                <h2>Perguntas <span class="text-gradient">Frequentes</span></h2>
+                <p>Esclareça suas dúvidas técnicas sobre o método e o acesso à plataforma.</p>
+            </div>
+            <div class="accordion" id="faq-accordion">
+                </div>
+        </div>
+    </section>
+
+    <section id="cta-section" class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <h2>Pronto para Dominar o Seu Mundo?</h2>
+                <p>Inscreva-se agora e receba instantaneamente o pack de blueprints exclusivos e o acesso à nossa comunidade VIP de engenheiros e builders.</p>
+                <div class="price-container">
+                    <span class="old-price">De R$ 197,00</span>
+                    <span class="current-price">Por apenas 12x de <span class="price-highlight">R$ 9,70</span></span>
+                    <span class="cash-price">ou R$ 97,00 à vista</span>
+                </div>
+                <button class="btn btn-primary btn-lg btn-block pulse">Quero Acesso Imediato à Comunidade Pro</button>
+                <p class="cta-subtext"><i class="fa-solid fa-lock"></i> Compra 100% segura. Acesso imediato via e-mail.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 CraftMaster Pro. Todos os direitos reservados. Este site não possui vínculos oficiais com a Mojang Studios ou a Microsoft.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
